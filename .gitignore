@@ -1,0 +1,9 @@
+venv/
+__pycache__/
+*.py[cod]
+*.bak
+.env
+chroma_data/
+data/chroma/
+data/chroma_data/
+*.zip
